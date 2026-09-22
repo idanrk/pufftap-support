@@ -3,42 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PuffTap Support</title>
+<title>PuffTap — Free Puff Counter for iPhone</title>
+<meta name="description" content="Count puffs in one tap from Control Center or your Lock Screen. Cut down at your own pace or simply track. Free, with no account, ads or subscription.">
+<link rel="canonical" href="https://idanrk.github.io/pufftap-support/">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<meta name="apple-itunes-app" content="app-id=6803587921">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PuffTap — Count puffs. One tap.">
+<meta property="og:description" content="A free puff counter for iPhone. Log from Control Center or your Lock Screen, and see your patterns. No account, ads or subscription.">
+<meta property="og:url" content="https://idanrk.github.io/pufftap-support/">
+<meta property="og:image" content="https://idanrk.github.io/pufftap-support/assets/icon.png">
+<meta property="og:image:alt" content="PuffTap app icon">
+<meta name="twitter:card" content="summary">
 <style>
-  body { font: 17px/1.6 -apple-system, "Segoe UI", sans-serif; color: #1a1d23; margin: 0; background: #fafbfc; }
-  header { background: linear-gradient(120deg, #045a6b, #0891b2); color: #fff; padding: 3rem 1rem; text-align: center; }
-  header h1 { margin: 0 0 .3rem; font-size: 2rem; }
-  header p { margin: 0; opacity: .9; }
-  main { max-width: 640px; margin: 0 auto; padding: 2rem 1rem 4rem; }
-  h2 { font-size: 1.15rem; margin: 2rem 0 .4rem; color: #067084; }
-  a { color: #067084; }
-  footer { text-align: center; color: #5b6472; font-size: .85rem; padding: 2rem 1rem; }
+  :root { color-scheme: light; --ink: #123b3b; --accent: #086d67; --paper: #f7faf9; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); margin: 0; background: var(--paper); }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  a:focus-visible { outline: 3px solid #146fba; outline-offset: 5px; }
+  .wrap { max-width: 1040px; margin: auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 0; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 750; font-size: 1.2rem; text-decoration: none; }
+  .brand img { width: 44px; height: 44px; border-radius: 12px; }
+  nav .links { display: flex; gap: 24px; font-size: .95rem; }
+  .hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 64px; align-items: center; padding: 42px 0 64px; }
+  .eyebrow { color: var(--accent); font-size: .875rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  h1 { font-size: clamp(2.6rem, 6vw, 4.3rem); line-height: 1.06; letter-spacing: -.045em; margin: 16px 0 24px; }
+  .intro { font-size: 1.2rem; max-width: 31rem; color: #385855; }
+  .cta { display: inline-flex; align-items: center; min-height: 52px; background: var(--ink); color: white; border-radius: 12px; padding: 12px 24px; font-weight: 650; text-decoration: none; margin: 14px 0 8px; }
+  .cta:hover { background: var(--accent); }
+  .small { font-size: .875rem; color: #526863; }
+  .proof { display: block; width: 100%; max-width: 310px; height: auto; margin: auto; border-radius: 22px; box-shadow: 0 14px 44px #123b3b18; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding: 36px 0 48px; border-top: 1px solid #cedfd9; }
+  h2 { font-size: 1.65rem; letter-spacing: -.02em; line-height: 1.2; margin: 0 0 16px; }
+  h3 { font-size: 1.05rem; margin: 0 0 10px; }
+  .features p { margin: 0; color: #385855; }
+  .support { max-width: 720px; padding: 44px 0; border-top: 1px solid #cedfd9; scroll-margin-top: 24px; }
+  details { border-bottom: 1px solid #cedfd9; padding: 18px 0; }
+  summary { cursor: pointer; font-weight: 650; }
+  details p { margin: 12px 0 0; color: #385855; }
+  footer { border-top: 1px solid #cedfd9; padding: 28px 0; margin-top: 24px; }
+  footer p { margin: 8px 0; }
+  @media (max-width: 700px) {
+    .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 24px; }
+    .hero .proof { max-width: 280px; }
+    .features { grid-template-columns: 1fr; gap: 24px; }
+    nav .links { gap: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PuffTap","operatingSystem":"iOS 18.0 or later","applicationCategory":"HealthApplication","url":"https://apps.apple.com/app/id6803587921","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A free puff counter for iPhone with one-tap logging from Control Center and the Lock Screen."}
+</script>
 </head>
 <body>
-<header>
-  <h1>PuffTap</h1>
-  <p>The puff counter you never have to unlock your phone for.</p>
-</header>
-<main>
-  <h2>Contact</h2>
-  <p>Questions, bugs, or ideas? Email <a href="mailto:idanr391@gmail.com">idanr391@gmail.com</a> — I read everything.</p>
-
-  <h2>How do I log without unlocking?</h2>
-  <p>Add the PuffTap control to Control Center (long-press Control Center → Add a Control → search "PuffTap"), or add the Lock Screen widget (long-press your Lock Screen → Customize). Both log a puff with one tap, even while the phone is locked. On iPhone 15 Pro and later you can also assign the Action Button, and Siri understands "Log a puff in PuffTap."</p>
-
-  <h2>PuffTap doesn't appear in the Control Center list</h2>
-  <p>Right after installing, iOS can take a minute to index new controls. Open the app once (or use the Lock Screen widget), then search again.</p>
-
-  <h2>I logged a puff by accident</h2>
-  <p>Tap Undo in the app, or use the undo button on the medium Home Screen widget. Undo always removes the most recent log.</p>
-
-  <h2>Where is my data stored?</h2>
-  <p>Only on your iPhone. PuffTap has no account, no server, and no analytics. Deleting the app deletes the data.</p>
-
-  <h2>How does the daily limit work?</h2>
-  <p>Your first week is a measuring week — the limit equals your starting baseline. From week two, if you chose "cut down gradually", PuffTap suggests a small weekly reduction based on your real average. "Just track" mode has no limits or nudges at all.</p>
-</main>
-<footer>© 2026 Idan Rokach · PuffTap is not a medical device and does not provide medical advice.</footer>
+<div class="wrap">
+  <nav aria-label="Main navigation">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="" width="44" height="44">PuffTap</a>
+    <div class="links"><a href="#support">Support</a><a href="privacy.html">Privacy</a></div>
+  </nav>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div>
+        <p class="eyebrow">Free puff counter for iPhone</p>
+        <h1 id="headline">Count puffs.<br>One tap.</h1>
+        <p class="intro">Log from Control Center or your Lock Screen without opening the app. Cut down at your own pace, or just get a clearer picture of your habit.</p>
+        <a class="cta" href="https://apps.apple.com/app/id6803587921">Download free on the App Store</a>
+        <p class="small">No account. No ads. No subscription.<br>For iPhone with iOS 18 or later.</p>
+      </div>
+      <img class="proof" src="assets/dashboard.png" alt="PuffTap dashboard showing a daily goal, logged puffs, resisted cravings and a weekly trend. Example data." width="1320" height="2868" fetchpriority="high">
+    </section>
+    <section class="features" aria-label="What PuffTap does">
+      <div><h3>Keep logging simple</h3><p>Use Control Center, Lock Screen or Home Screen widgets, Siri, or the Action Button on supported iPhones.</p></div>
+      <div><h3>See your patterns</h3><p>See the time since your last puff, your busiest hours and your weekly trend. Count resisted cravings too.</p></div>
+      <div><h3>Go at your own pace</h3><p>Set a daily limit and adjust it as you cut down. Or choose “Just track” for awareness without limits or nudges.</p></div>
+    </section>
+    <section class="support" id="support" aria-labelledby="support-heading">
+      <h2 id="support-heading">A little help getting started</h2>
+      <details open>
+        <summary>How do I log without opening the app?</summary>
+        <p>Open PuffTap once and finish setup. Then open Control Center, touch and hold an empty area, tap “Add a Control” and search for PuffTap. You can also add the PuffTap widget by touching and holding your Lock Screen, then choosing Customize → Lock Screen → Add Widgets.</p>
+        <p>For the Action Button on a supported iPhone, open Settings → Action Button, swipe to Shortcut, then choose “Log Puff” from PuffTap. Or ask Siri to “Log a puff in PuffTap.” The app’s Settings → Set up your surfaces has the full guides.</p>
+      </details>
+      <details><summary>PuffTap doesn’t appear in the Control Center list</summary><p>Right after installing, iOS can take a minute to index new controls. Open the app once, then search again. You can use the app or a Home Screen widget while you wait.</p></details>
+      <details><summary>I logged a puff by accident</summary><p>Tap Undo in the app, or use the undo button on the medium Home Screen widget. Undo removes the most recent log.</p></details>
+      <details><summary>Where is my data stored?</summary><p>Your puff logs, daily limit and personal progress stay on your iPhone. PuffTap sends anonymous feature-usage statistics through TelemetryDeck, never puff counts. There are no accounts or ads. Read the <a href="privacy.html">privacy policy</a> for details.</p></details>
+      <details><summary>How does the daily limit work?</summary><p>In “Cut down gradually” mode, your starting baseline sets your first daily limit. After a week, Settings can suggest a lower limit based on your recent average; you choose whether to apply it. “Just track” mode has no limits or over-limit nudges.</p></details>
+      <details><summary>Is PuffTap really free?</summary><p>Yes. PuffTap is free to download and use, with no subscription, ads or in-app purchases.</p></details>
+      <p>Questions, bugs or ideas? Email <a href="mailto:idanr391@gmail.com">idanr391@gmail.com</a>.</p>
+    </section>
+  </main>
+  <footer class="small"><p>© 2026 Idan Rokach · <a href="privacy.html">Privacy policy</a></p><p>PuffTap is not a medical device and does not provide medical advice.</p></footer>
+</div>
 </body>
 </html>
